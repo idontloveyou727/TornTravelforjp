@@ -1,12 +1,12 @@
 {
   "active_prediction_evaluation": {
-    "anchor_at": "2026-11-28T19:42:00+00:00",
-    "created_at": "2026-11-28T19:40:44.964726+00:00",
+    "anchor_at": "2026-11-28T22:15:00+00:00",
+    "created_at": "2026-11-28T21:40:43.648980+00:00",
     "predicted_interval_ticks": 112,
-    "predicted_restock_at": "2026-11-28T21:34:00+00:00",
+    "predicted_restock_at": "2026-11-29T00:07:00+00:00",
     "prediction_method": "MEDIAN_HISTORY",
-    "window_end_at": "2026-11-28T21:50:00+00:00",
-    "window_start_at": "2026-11-28T21:18:00+00:00"
+    "window_end_at": "2026-11-29T00:23:00+00:00",
+    "window_start_at": "2026-11-28T23:51:00+00:00"
   },
   "current_cycle_depletion_rate_samples": [],
   "depletion_rate_history": {
@@ -125,7 +125,6 @@
   "depletion_rate_per_minute": 71.99660879973307,
   "depletion_to_restock_interval_ticks": [
     112,
-    112,
     116,
     121,
     102,
@@ -133,21 +132,22 @@
     104,
     227,
     104,
-    128
+    128,
+    118
   ],
   "last_estimated_depleted_at": "2026-11-28T19:42:00+00:00",
-  "last_estimated_restock_at": "2026-11-28T19:36:00+00:00",
+  "last_estimated_restock_at": "2026-11-28T21:40:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T15:55:00+00:00",
-  "last_observed_at": "2026-11-28T21:38:22.953070+00:00",
+  "last_observed_at": "2026-11-28T21:40:43.648137+00:00",
   "last_positive_observation": {
     "country": "Japan",
     "item_id": 206,
-    "observed_at": "2026-11-28T19:38:29.198999+00:00",
-    "quantity": 246
+    "observed_at": "2026-11-28T21:40:43.648137+00:00",
+    "quantity": 2467
   },
-  "last_predicted_restock_at": "2026-11-28T21:34:00+00:00",
-  "last_quantity": 0,
-  "last_restock_normalized_at": "2026-11-28T19:36:00+00:00",
+  "last_predicted_restock_at": "2026-11-29T00:07:00+00:00",
+  "last_quantity": 2467,
+  "last_restock_normalized_at": "2026-11-28T21:40:00+00:00",
   "pending_notifications": [
     {
       "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
@@ -18034,24 +18034,10 @@
     "accuracy": 0.72,
     "correct_count": 36,
     "evaluated_count": 50,
-    "last_error_ticks": 19,
+    "last_error_ticks": 6,
     "tolerance_ticks": 16
   },
   "prediction_evaluation_history": [
-    {
-      "actual_restock_at": "2026-11-23T05:49:00+00:00",
-      "anchor_at": "2026-11-23T03:54:00+00:00",
-      "correct": true,
-      "created_at": "2026-11-23T03:54:22.934141+00:00",
-      "error_ticks": 15,
-      "evaluated_at": "2026-11-23T05:56:26.421227+00:00",
-      "predicted_interval_ticks": 100,
-      "predicted_restock_at": "2026-11-23T05:34:00+00:00",
-      "prediction_method": "MEDIAN_HISTORY",
-      "tolerance_ticks": 16,
-      "window_end_at": "2026-11-23T05:50:00+00:00",
-      "window_start_at": "2026-11-23T05:18:00+00:00"
-    },
     {
       "actual_restock_at": "2026-11-23T08:23:00+00:00",
       "anchor_at": "2026-11-23T06:18:00+00:00",
@@ -18737,6 +18723,20 @@
       "tolerance_ticks": 16,
       "window_end_at": "2026-11-28T19:33:00+00:00",
       "window_start_at": "2026-11-28T19:01:00+00:00"
+    },
+    {
+      "actual_restock_at": "2026-11-28T21:40:00+00:00",
+      "anchor_at": "2026-11-28T19:42:00+00:00",
+      "correct": true,
+      "created_at": "2026-11-28T19:40:44.964726+00:00",
+      "error_ticks": 6,
+      "evaluated_at": "2026-11-28T21:40:43.648483+00:00",
+      "predicted_interval_ticks": 112,
+      "predicted_restock_at": "2026-11-28T21:34:00+00:00",
+      "prediction_method": "MEDIAN_HISTORY",
+      "tolerance_ticks": 16,
+      "window_end_at": "2026-11-28T21:50:00+00:00",
+      "window_start_at": "2026-11-28T21:18:00+00:00"
     }
   ],
   "recent_depleted_times": [
@@ -18753,7 +18753,6 @@
     "2026-11-28T19:42:00+00:00"
   ],
   "recent_restock_times": [
-    "2026-11-27T19:27:00+00:00",
     "2026-11-27T21:40:00+00:00",
     "2026-11-27T23:54:00+00:00",
     "2026-11-28T02:10:00+00:00",
@@ -18763,7 +18762,8 @@
     "2026-11-28T10:57:00+00:00",
     "2026-11-28T15:04:00+00:00",
     "2026-11-28T17:10:00+00:00",
-    "2026-11-28T19:36:00+00:00"
+    "2026-11-28T19:36:00+00:00",
+    "2026-11-28T21:40:00+00:00"
   ],
   "sent_notification_keys": []
 }
