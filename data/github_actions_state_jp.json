@@ -1,19 +1,16 @@
 {
   "active_prediction_evaluation": {
     "anchor_at": "2026-11-29T23:30:00+00:00",
-    "created_at": "2026-11-29T23:26:29.283261+00:00",
+    "created_at": "2026-11-29T23:31:07.700659+00:00",
     "predicted_interval_ticks": 107,
     "predicted_restock_at": "2026-11-30T01:17:00+00:00",
     "prediction_method": "MEDIAN_HISTORY",
     "window_end_at": "2026-11-30T01:33:00+00:00",
     "window_start_at": "2026-11-30T01:01:00+00:00"
   },
-  "current_cycle_depletion_rate_samples": [
-    89.02810743395068
-  ],
+  "current_cycle_depletion_rate_samples": [],
   "depletion_rate_history": {
     "HIGH_TRAFFIC": [
-      113.29136242626501,
       35.31709750302234,
       53.35501104422574,
       1237.3160478110724,
@@ -47,7 +44,8 @@
       318.39091425768345,
       180.7634738995297,
       82.3668977580344,
-      46.80385083363119
+      46.80385083363119,
+      89.02810743395068
     ],
     "LOW_TRAFFIC": [
       45.57857230393249,
@@ -137,10 +135,10 @@
     111,
     104
   ],
-  "last_estimated_depleted_at": "2026-11-29T21:30:00+00:00",
+  "last_estimated_depleted_at": "2026-11-29T23:30:00+00:00",
   "last_estimated_restock_at": "2026-11-29T23:14:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T15:55:00+00:00",
-  "last_observed_at": "2026-11-29T23:28:34.636419+00:00",
+  "last_observed_at": "2026-11-29T23:31:07.700271+00:00",
   "last_positive_observation": {
     "country": "Japan",
     "item_id": 206,
@@ -148,7 +146,7 @@
     "quantity": 43
   },
   "last_predicted_restock_at": "2026-11-30T01:17:00+00:00",
-  "last_quantity": 43,
+  "last_quantity": 0,
   "last_restock_normalized_at": "2026-11-29T23:14:00+00:00",
   "pending_notifications": [
     {
@@ -18558,6 +18556,50 @@
       "sent_at": null,
       "status": "FAILED",
       "target_time": "2026-11-29T22:13:00+00:00"
+    },
+    {
+      "key": "AIRSTRIP_DEPARTURE_REMINDER:2026-11-29T23:30:00+00:00:2026-11-30T01:05:00+00:00",
+      "notification_type": "AIRSTRIP_DEPARTURE_REMINDER",
+      "prediction": {
+        "airstrip_departure_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_latest_departure_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_ping_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_recommended_departure_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_target_restock_at": "2026-11-30T03:35:00+00:00",
+        "based_on_restock_event_id": 0,
+        "business_class_target_restock_at": "2026-11-30T01:17:00+00:00",
+        "business_departure_at": "2026-11-30T00:13:00+00:00",
+        "business_latest_departure_at": "2026-11-30T00:13:00+00:00",
+        "business_ping_at": "2026-11-30T00:13:00+00:00",
+        "business_recommended_departure_at": "2026-11-30T00:13:00+00:00",
+        "predicted_interval_ticks": 107,
+        "predicted_restock_at": "2026-11-30T01:17:00+00:00",
+        "prediction_method": "MEDIAN_HISTORY"
+      },
+      "status": "PENDING",
+      "target_time": "2026-11-30T01:05:00+00:00"
+    },
+    {
+      "key": "BUSINESS_DEPARTURE_REMINDER:2026-11-29T23:30:00+00:00:2026-11-30T00:13:00+00:00",
+      "notification_type": "BUSINESS_DEPARTURE_REMINDER",
+      "prediction": {
+        "airstrip_departure_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_latest_departure_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_ping_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_recommended_departure_at": "2026-11-30T01:05:00+00:00",
+        "airstrip_target_restock_at": "2026-11-30T03:35:00+00:00",
+        "based_on_restock_event_id": 0,
+        "business_class_target_restock_at": "2026-11-30T01:17:00+00:00",
+        "business_departure_at": "2026-11-30T00:13:00+00:00",
+        "business_latest_departure_at": "2026-11-30T00:13:00+00:00",
+        "business_ping_at": "2026-11-30T00:13:00+00:00",
+        "business_recommended_departure_at": "2026-11-30T00:13:00+00:00",
+        "predicted_interval_ticks": 107,
+        "predicted_restock_at": "2026-11-30T01:17:00+00:00",
+        "prediction_method": "MEDIAN_HISTORY"
+      },
+      "status": "PENDING",
+      "target_time": "2026-11-30T00:13:00+00:00"
     }
   ],
   "prediction_accuracy": {
@@ -19270,7 +19312,6 @@
     }
   ],
   "recent_depleted_times": [
-    "2026-11-28T21:49:00+00:00",
     "2026-11-28T23:52:00+00:00",
     "2026-11-29T02:12:00+00:00",
     "2026-11-29T06:33:00+00:00",
@@ -19280,7 +19321,8 @@
     "2026-11-29T15:11:00+00:00",
     "2026-11-29T17:11:00+00:00",
     "2026-11-29T19:23:00+00:00",
-    "2026-11-29T21:30:00+00:00"
+    "2026-11-29T21:30:00+00:00",
+    "2026-11-29T23:30:00+00:00"
   ],
   "recent_restock_times": [
     "2026-11-28T23:36:00+00:00",
