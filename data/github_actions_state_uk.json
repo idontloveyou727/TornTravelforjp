@@ -138,7 +138,7 @@
   "last_estimated_depleted_at": "2026-12-01T20:27:00+00:00",
   "last_estimated_restock_at": "2026-12-01T17:56:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T11:30:00+00:00",
-  "last_observed_at": "2026-12-01T21:01:28.260324+00:00",
+  "last_observed_at": "2026-12-01T21:42:28.758685+00:00",
   "last_positive_observation": {
     "country": "UK",
     "item_id": 206,
@@ -10566,6 +10566,7 @@
       "target_time": "2026-12-01T20:42:00+00:00"
     },
     {
+      "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
       "key": "BUSINESS_DEPARTURE_REMINDER:2026-12-01T20:27:00+00:00:2026-12-01T21:42:00+00:00",
       "notification_type": "BUSINESS_DEPARTURE_REMINDER",
       "prediction": {
@@ -10584,7 +10585,8 @@
         "predicted_restock_at": "2026-12-01T22:27:00+00:00",
         "prediction_method": "MEDIAN_HISTORY"
       },
-      "status": "PENDING",
+      "sent_at": null,
+      "status": "FAILED",
       "target_time": "2026-12-01T21:42:00+00:00"
     }
   ],
