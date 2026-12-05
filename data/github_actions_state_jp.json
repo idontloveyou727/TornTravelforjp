@@ -138,7 +138,7 @@
   "last_estimated_depleted_at": "2026-12-05T23:03:00+00:00",
   "last_estimated_restock_at": "2026-12-05T22:37:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T15:55:00+00:00",
-  "last_observed_at": "2026-12-05T23:40:41.890484+00:00",
+  "last_observed_at": "2026-12-05T23:42:22.653878+00:00",
   "last_positive_observation": {
     "country": "Japan",
     "item_id": 206,
@@ -20980,6 +20980,7 @@
       "target_time": "2026-12-06T00:26:00+00:00"
     },
     {
+      "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
       "key": "BUSINESS_DEPARTURE_REMINDER:2026-12-05T23:03:00+00:00:2026-12-05T23:41:00+00:00",
       "notification_type": "BUSINESS_DEPARTURE_REMINDER",
       "prediction": {
@@ -20998,7 +20999,8 @@
         "predicted_restock_at": "2026-12-06T00:45:00+00:00",
         "prediction_method": "MEDIAN_HISTORY"
       },
-      "status": "PENDING",
+      "sent_at": null,
+      "status": "FAILED",
       "target_time": "2026-12-05T23:41:00+00:00"
     }
   ],
