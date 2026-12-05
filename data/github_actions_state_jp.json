@@ -9,7 +9,8 @@
     "window_start_at": "2026-12-05T20:31:00+00:00"
   },
   "current_cycle_depletion_rate_samples": [
-    143.8067228137501
+    143.8067228137501,
+    111.44427508479347
   ],
   "depletion_rate_history": {
     "HIGH_TRAFFIC": [
@@ -140,15 +141,15 @@
   "last_estimated_depleted_at": "2026-12-05T16:53:00+00:00",
   "last_estimated_restock_at": "2026-12-05T18:40:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T15:55:00+00:00",
-  "last_observed_at": "2026-12-05T18:52:24.420471+00:00",
+  "last_observed_at": "2026-12-05T18:54:22.865317+00:00",
   "last_positive_observation": {
     "country": "Japan",
     "item_id": 206,
-    "observed_at": "2026-12-05T18:52:24.420471+00:00",
-    "quantity": 340
+    "observed_at": "2026-12-05T18:54:22.865317+00:00",
+    "quantity": 120
   },
   "last_predicted_restock_at": "2026-12-05T20:47:00+00:00",
-  "last_quantity": 340,
+  "last_quantity": 120,
   "last_restock_normalized_at": "2026-12-05T18:40:00+00:00",
   "pending_notifications": [
     {
@@ -20768,6 +20769,7 @@
       "target_time": "2026-12-05T13:27:00+00:00"
     },
     {
+      "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
       "key": "AIRSTRIP_DEPARTURE_REMINDER:2026-12-05T14:59:00+00:00:2026-12-05T18:54:00+00:00",
       "notification_type": "AIRSTRIP_DEPARTURE_REMINDER",
       "prediction": {
@@ -20786,7 +20788,8 @@
         "predicted_restock_at": "2026-12-05T16:51:00+00:00",
         "prediction_method": "MEDIAN_HISTORY"
       },
-      "status": "PENDING",
+      "sent_at": null,
+      "status": "FAILED",
       "target_time": "2026-12-05T18:54:00+00:00"
     },
     {
