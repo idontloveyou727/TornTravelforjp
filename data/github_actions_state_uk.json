@@ -32,7 +32,8 @@
     18.13800074630897,
     3.8218246772325744,
     8.267215971437437,
-    21.744411351267086
+    21.744411351267086,
+    1.4485605758176365
   ],
   "depletion_rate_history": {
     "HIGH_TRAFFIC": [
@@ -163,15 +164,15 @@
   "last_estimated_depleted_at": "2026-12-05T05:30:00+00:00",
   "last_estimated_restock_at": "2026-12-05T05:40:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T11:30:00+00:00",
-  "last_observed_at": "2026-12-05T06:46:24.067470+00:00",
+  "last_observed_at": "2026-12-05T06:48:28.328756+00:00",
   "last_positive_observation": {
     "country": "UK",
     "item_id": 206,
-    "observed_at": "2026-12-05T06:46:24.067470+00:00",
-    "quantity": 1954
+    "observed_at": "2026-12-05T06:48:28.328756+00:00",
+    "quantity": 1951
   },
   "last_predicted_restock_at": "2026-12-05T07:52:00+00:00",
-  "last_quantity": 1954,
+  "last_quantity": 1951,
   "last_restock_normalized_at": "2026-12-05T05:40:00+00:00",
   "pending_notifications": [
     {
@@ -11455,6 +11456,7 @@
       "target_time": "2026-12-05T05:47:00+00:00"
     },
     {
+      "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
       "key": "BUSINESS_DEPARTURE_REMINDER:2026-12-05T05:30:00+00:00:2026-12-05T06:47:00+00:00",
       "notification_type": "BUSINESS_DEPARTURE_REMINDER",
       "prediction": {
@@ -11473,7 +11475,8 @@
         "predicted_restock_at": "2026-12-05T07:32:00+00:00",
         "prediction_method": "MEDIAN_HISTORY"
       },
-      "status": "PENDING",
+      "sent_at": null,
+      "status": "FAILED",
       "target_time": "2026-12-05T06:47:00+00:00"
     }
   ],
