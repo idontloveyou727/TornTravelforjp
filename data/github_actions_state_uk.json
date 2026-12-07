@@ -1,37 +1,16 @@
 {
   "active_prediction_evaluation": {
-    "anchor_at": "2026-12-07T22:00:00+00:00",
-    "created_at": "2026-12-07T21:50:51.776465+00:00",
+    "anchor_at": "2026-12-07T22:20:00+00:00",
+    "created_at": "2026-12-07T22:14:24.387567+00:00",
     "predicted_interval_ticks": 121,
-    "predicted_restock_at": "2026-12-08T00:01:00+00:00",
+    "predicted_restock_at": "2026-12-08T00:21:00+00:00",
     "prediction_method": "MEDIAN_HISTORY",
-    "window_end_at": "2026-12-08T00:10:00+00:00",
-    "window_start_at": "2026-12-07T23:52:00+00:00"
+    "window_end_at": "2026-12-08T00:30:00+00:00",
+    "window_start_at": "2026-12-08T00:12:00+00:00"
   },
-  "current_cycle_depletion_rate_samples": [
-    58.99031239962037,
-    25.72844038540181,
-    51.82934686189947,
-    24.313093498945083,
-    29.75736474939304,
-    0.8627391998352743,
-    34.17691219504917,
-    0.4909734932412179,
-    7.511536840328521,
-    14.077653714370163
-  ],
+  "current_cycle_depletion_rate_samples": [],
   "depletion_rate_history": {
     "HIGH_TRAFFIC": [
-      21.27793591800422,
-      26.26145289737391,
-      22.39286509032489,
-      8.511790575652475,
-      13.265285660520247,
-      4.396808904970136,
-      37.27251048136098,
-      36.01112194024513,
-      12.996252891485765,
-      25.91169484416205,
       24.786422674367664,
       2.2569156550559453,
       12.62593070915126,
@@ -56,7 +35,17 @@
       13.91857771224116,
       18.949251378242217,
       5.206658750751961,
-      8.648736860456026
+      8.648736860456026,
+      58.99031239962037,
+      25.72844038540181,
+      51.82934686189947,
+      24.313093498945083,
+      29.75736474939304,
+      0.8627391998352743,
+      34.17691219504917,
+      0.4909734932412179,
+      7.511536840328521,
+      14.077653714370163
     ],
     "LOW_TRAFFIC": [
       33.309041761757975,
@@ -146,18 +135,18 @@
     124,
     133
   ],
-  "last_estimated_depleted_at": "2026-12-07T19:37:00+00:00",
+  "last_estimated_depleted_at": "2026-12-07T22:20:00+00:00",
   "last_estimated_restock_at": "2026-12-07T21:50:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T11:30:00+00:00",
-  "last_observed_at": "2026-12-07T22:12:27.578013+00:00",
+  "last_observed_at": "2026-12-07T22:14:24.386916+00:00",
   "last_positive_observation": {
     "country": "UK",
     "item_id": 206,
     "observed_at": "2026-12-07T22:12:27.578013+00:00",
     "quantity": 1896
   },
-  "last_predicted_restock_at": "2026-12-08T00:01:00+00:00",
-  "last_quantity": 1896,
+  "last_predicted_restock_at": "2026-12-08T00:21:00+00:00",
+  "last_quantity": 0,
   "last_restock_normalized_at": "2026-12-07T21:50:00+00:00",
   "pending_notifications": [
     {
@@ -12039,6 +12028,50 @@
       "sent_at": null,
       "status": "FAILED",
       "target_time": "2026-12-07T20:53:00+00:00"
+    },
+    {
+      "key": "AIRSTRIP_DEPARTURE_REMINDER:2026-12-07T22:20:00+00:00:2026-12-07T22:36:00+00:00",
+      "notification_type": "AIRSTRIP_DEPARTURE_REMINDER",
+      "prediction": {
+        "airstrip_departure_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_latest_departure_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_ping_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_recommended_departure_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_target_restock_at": "2026-12-08T00:21:00+00:00",
+        "based_on_restock_event_id": 0,
+        "business_class_target_restock_at": "2026-12-08T00:21:00+00:00",
+        "business_departure_at": "2026-12-07T23:36:00+00:00",
+        "business_latest_departure_at": "2026-12-07T23:36:00+00:00",
+        "business_ping_at": "2026-12-07T23:36:00+00:00",
+        "business_recommended_departure_at": "2026-12-07T23:36:00+00:00",
+        "predicted_interval_ticks": 121,
+        "predicted_restock_at": "2026-12-08T00:21:00+00:00",
+        "prediction_method": "MEDIAN_HISTORY"
+      },
+      "status": "PENDING",
+      "target_time": "2026-12-07T22:36:00+00:00"
+    },
+    {
+      "key": "BUSINESS_DEPARTURE_REMINDER:2026-12-07T22:20:00+00:00:2026-12-07T23:36:00+00:00",
+      "notification_type": "BUSINESS_DEPARTURE_REMINDER",
+      "prediction": {
+        "airstrip_departure_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_latest_departure_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_ping_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_recommended_departure_at": "2026-12-07T22:36:00+00:00",
+        "airstrip_target_restock_at": "2026-12-08T00:21:00+00:00",
+        "based_on_restock_event_id": 0,
+        "business_class_target_restock_at": "2026-12-08T00:21:00+00:00",
+        "business_departure_at": "2026-12-07T23:36:00+00:00",
+        "business_latest_departure_at": "2026-12-07T23:36:00+00:00",
+        "business_ping_at": "2026-12-07T23:36:00+00:00",
+        "business_recommended_departure_at": "2026-12-07T23:36:00+00:00",
+        "predicted_interval_ticks": 121,
+        "predicted_restock_at": "2026-12-08T00:21:00+00:00",
+        "prediction_method": "MEDIAN_HISTORY"
+      },
+      "status": "PENDING",
+      "target_time": "2026-12-07T23:36:00+00:00"
     }
   ],
   "prediction_accuracy": {
@@ -12751,7 +12784,6 @@
     }
   ],
   "recent_depleted_times": [
-    "2026-12-05T14:19:00+00:00",
     "2026-12-05T19:07:00+00:00",
     "2026-12-06T01:32:00+00:00",
     "2026-12-06T08:35:00+00:00",
@@ -12761,7 +12793,8 @@
     "2026-12-07T02:55:00+00:00",
     "2026-12-07T10:09:00+00:00",
     "2026-12-07T15:02:00+00:00",
-    "2026-12-07T19:37:00+00:00"
+    "2026-12-07T19:37:00+00:00",
+    "2026-12-07T22:20:00+00:00"
   ],
   "recent_restock_times": [
     "2026-12-05T16:26:00+00:00",
