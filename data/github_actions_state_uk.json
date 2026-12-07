@@ -1,12 +1,12 @@
 {
   "active_prediction_evaluation": {
-    "anchor_at": "2026-12-07T22:20:00+00:00",
-    "created_at": "2026-12-07T22:14:24.387567+00:00",
+    "anchor_at": "2026-12-07T22:24:00+00:00",
+    "created_at": "2026-12-07T22:16:32.979636+00:00",
     "predicted_interval_ticks": 121,
-    "predicted_restock_at": "2026-12-08T00:21:00+00:00",
+    "predicted_restock_at": "2026-12-08T00:25:00+00:00",
     "prediction_method": "MEDIAN_HISTORY",
-    "window_end_at": "2026-12-08T00:30:00+00:00",
-    "window_start_at": "2026-12-08T00:12:00+00:00"
+    "window_end_at": "2026-12-08T00:34:00+00:00",
+    "window_start_at": "2026-12-08T00:16:00+00:00"
   },
   "current_cycle_depletion_rate_samples": [],
   "depletion_rate_history": {
@@ -136,18 +136,18 @@
     133
   ],
   "last_estimated_depleted_at": "2026-12-07T22:20:00+00:00",
-  "last_estimated_restock_at": "2026-12-07T21:50:00+00:00",
+  "last_estimated_restock_at": "2026-12-07T22:15:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T11:30:00+00:00",
-  "last_observed_at": "2026-12-07T22:14:24.386916+00:00",
+  "last_observed_at": "2026-12-07T22:16:32.978872+00:00",
   "last_positive_observation": {
     "country": "UK",
     "item_id": 206,
-    "observed_at": "2026-12-07T22:12:27.578013+00:00",
-    "quantity": 1896
+    "observed_at": "2026-12-07T22:16:32.978872+00:00",
+    "quantity": 1875
   },
-  "last_predicted_restock_at": "2026-12-08T00:21:00+00:00",
-  "last_quantity": 0,
-  "last_restock_normalized_at": "2026-12-07T21:50:00+00:00",
+  "last_predicted_restock_at": "2026-12-08T00:25:00+00:00",
+  "last_quantity": 1875,
+  "last_restock_normalized_at": "2026-12-07T22:15:00+00:00",
   "pending_notifications": [
     {
       "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
@@ -12075,27 +12075,13 @@
     }
   ],
   "prediction_accuracy": {
-    "accuracy": 0.62,
-    "correct_count": 31,
+    "accuracy": 0.6,
+    "correct_count": 30,
     "evaluated_count": 50,
-    "last_error_ticks": 12,
+    "last_error_ticks": -126,
     "tolerance_ticks": 9
   },
   "prediction_evaluation_history": [
-    {
-      "actual_restock_at": "2026-11-28T09:02:00+00:00",
-      "anchor_at": "2026-11-28T06:57:00+00:00",
-      "correct": true,
-      "created_at": "2026-11-28T06:58:24.695384+00:00",
-      "error_ticks": 4,
-      "evaluated_at": "2026-11-28T09:02:30.516700+00:00",
-      "predicted_interval_ticks": 121,
-      "predicted_restock_at": "2026-11-28T08:58:00+00:00",
-      "prediction_method": "MEDIAN_HISTORY",
-      "tolerance_ticks": 9,
-      "window_end_at": "2026-11-28T09:07:00+00:00",
-      "window_start_at": "2026-11-28T08:49:00+00:00"
-    },
     {
       "actual_restock_at": "2026-11-28T16:30:00+00:00",
       "anchor_at": "2026-11-28T15:39:00+00:00",
@@ -12781,6 +12767,20 @@
       "tolerance_ticks": 9,
       "window_end_at": "2026-12-07T21:47:00+00:00",
       "window_start_at": "2026-12-07T21:29:00+00:00"
+    },
+    {
+      "actual_restock_at": "2026-12-07T22:15:00+00:00",
+      "anchor_at": "2026-12-07T22:20:00+00:00",
+      "correct": false,
+      "created_at": "2026-12-07T22:14:24.387567+00:00",
+      "error_ticks": -126,
+      "evaluated_at": "2026-12-07T22:16:32.979167+00:00",
+      "predicted_interval_ticks": 121,
+      "predicted_restock_at": "2026-12-08T00:21:00+00:00",
+      "prediction_method": "MEDIAN_HISTORY",
+      "tolerance_ticks": 9,
+      "window_end_at": "2026-12-08T00:30:00+00:00",
+      "window_start_at": "2026-12-08T00:12:00+00:00"
     }
   ],
   "recent_depleted_times": [
@@ -12797,7 +12797,6 @@
     "2026-12-07T22:20:00+00:00"
   ],
   "recent_restock_times": [
-    "2026-12-05T16:26:00+00:00",
     "2026-12-05T21:14:00+00:00",
     "2026-12-06T03:22:00+00:00",
     "2026-12-06T10:34:00+00:00",
@@ -12807,7 +12806,8 @@
     "2026-12-07T04:50:00+00:00",
     "2026-12-07T12:20:00+00:00",
     "2026-12-07T17:06:00+00:00",
-    "2026-12-07T21:50:00+00:00"
+    "2026-12-07T21:50:00+00:00",
+    "2026-12-07T22:15:00+00:00"
   ],
   "sent_notification_keys": []
 }
