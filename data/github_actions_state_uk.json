@@ -9,7 +9,6 @@
     "window_start_at": "2026-12-08T05:10:00+00:00"
   },
   "current_cycle_depletion_rate_samples": [
-    0.8452418101932457,
     0.5779126578832098,
     1.8495248755547187,
     14.61977827206929,
@@ -43,7 +42,8 @@
     14.433516009792273,
     0.7655663661890982,
     13.891547186199727,
-    0.8570241899005627
+    0.8570241899005627,
+    0.5176115697504279
   ],
   "depletion_rate_history": {
     "HIGH_TRAFFIC": [
@@ -174,15 +174,15 @@
   "last_estimated_depleted_at": "2026-12-08T01:21:00+00:00",
   "last_estimated_restock_at": "2026-12-08T03:12:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T11:30:00+00:00",
-  "last_observed_at": "2026-12-08T08:40:46.269698+00:00",
+  "last_observed_at": "2026-12-08T08:42:42.186736+00:00",
   "last_positive_observation": {
     "country": "UK",
     "item_id": 206,
-    "observed_at": "2026-12-08T08:40:46.269698+00:00",
-    "quantity": 251
+    "observed_at": "2026-12-08T08:42:42.186736+00:00",
+    "quantity": 250
   },
   "last_predicted_restock_at": "2026-12-08T05:19:00+00:00",
-  "last_quantity": 251,
+  "last_quantity": 250,
   "last_restock_normalized_at": "2026-12-08T03:12:00+00:00",
   "pending_notifications": [
     {
