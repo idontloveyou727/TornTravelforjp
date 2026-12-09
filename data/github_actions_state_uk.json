@@ -1,12 +1,12 @@
 {
   "active_prediction_evaluation": {
-    "anchor_at": "2026-12-09T07:45:00+00:00",
-    "created_at": "2026-12-09T07:46:26.371082+00:00",
-    "predicted_interval_ticks": 127,
-    "predicted_restock_at": "2026-12-09T09:52:00+00:00",
+    "anchor_at": "2026-12-09T08:11:00+00:00",
+    "created_at": "2026-12-09T08:01:12.095666+00:00",
+    "predicted_interval_ticks": 124,
+    "predicted_restock_at": "2026-12-09T10:15:00+00:00",
     "prediction_method": "MEDIAN_HISTORY",
-    "window_end_at": "2026-12-09T10:01:00+00:00",
-    "window_start_at": "2026-12-09T09:43:00+00:00"
+    "window_end_at": "2026-12-09T10:24:00+00:00",
+    "window_start_at": "2026-12-09T10:06:00+00:00"
   },
   "current_cycle_depletion_rate_samples": [],
   "depletion_rate_history": {
@@ -124,7 +124,6 @@
   },
   "depletion_rate_per_minute": 265.0,
   "depletion_to_restock_interval_ticks": [
-    131,
     124,
     133,
     111,
@@ -133,21 +132,22 @@
     17,
     11,
     19,
-    1
+    1,
+    16
   ],
   "last_estimated_depleted_at": "2026-12-09T07:45:00+00:00",
-  "last_estimated_restock_at": "2026-12-09T06:42:00+00:00",
+  "last_estimated_restock_at": "2026-12-09T08:01:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T11:30:00+00:00",
-  "last_observed_at": "2026-12-09T07:46:26.370450+00:00",
+  "last_observed_at": "2026-12-09T08:01:12.095095+00:00",
   "last_positive_observation": {
     "country": "UK",
     "item_id": 206,
-    "observed_at": "2026-12-09T07:44:27.360761+00:00",
-    "quantity": 7
+    "observed_at": "2026-12-09T08:01:12.095095+00:00",
+    "quantity": 2499
   },
-  "last_predicted_restock_at": "2026-12-09T09:52:00+00:00",
-  "last_quantity": 0,
-  "last_restock_normalized_at": "2026-12-09T06:42:00+00:00",
+  "last_predicted_restock_at": "2026-12-09T10:15:00+00:00",
+  "last_quantity": 2499,
+  "last_restock_normalized_at": "2026-12-09T08:01:00+00:00",
   "pending_notifications": [
     {
       "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
@@ -12390,6 +12390,7 @@
       "target_time": "2026-12-09T07:00:00+00:00"
     },
     {
+      "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
       "key": "BUSINESS_DEPARTURE_REMINDER:2026-12-09T06:41:00+00:00:2026-12-09T08:00:00+00:00",
       "notification_type": "BUSINESS_DEPARTURE_REMINDER",
       "prediction": {
@@ -12408,7 +12409,8 @@
         "predicted_restock_at": "2026-12-09T08:45:00+00:00",
         "prediction_method": "MEDIAN_HISTORY"
       },
-      "status": "PENDING",
+      "sent_at": null,
+      "status": "FAILED",
       "target_time": "2026-12-09T08:00:00+00:00"
     },
     {
@@ -12457,27 +12459,13 @@
     }
   ],
   "prediction_accuracy": {
-    "accuracy": 0.58,
-    "correct_count": 29,
+    "accuracy": 0.56,
+    "correct_count": 28,
     "evaluated_count": 50,
-    "last_error_ticks": -123,
+    "last_error_ticks": -111,
     "tolerance_ticks": 9
   },
   "prediction_evaluation_history": [
-    {
-      "actual_restock_at": "2026-11-29T20:01:00+00:00",
-      "anchor_at": "2026-11-29T17:57:00+00:00",
-      "correct": true,
-      "created_at": "2026-11-29T17:58:25.618120+00:00",
-      "error_ticks": -4,
-      "evaluated_at": "2026-11-29T20:01:12.384539+00:00",
-      "predicted_interval_ticks": 128,
-      "predicted_restock_at": "2026-11-29T20:05:00+00:00",
-      "prediction_method": "MEDIAN_HISTORY",
-      "tolerance_ticks": 9,
-      "window_end_at": "2026-11-29T20:14:00+00:00",
-      "window_start_at": "2026-11-29T19:56:00+00:00"
-    },
     {
       "actual_restock_at": "2026-11-29T23:58:00+00:00",
       "anchor_at": "2026-11-29T21:57:00+00:00",
@@ -13163,6 +13151,20 @@
       "tolerance_ticks": 9,
       "window_end_at": "2026-12-09T08:54:00+00:00",
       "window_start_at": "2026-12-09T08:36:00+00:00"
+    },
+    {
+      "actual_restock_at": "2026-12-09T08:01:00+00:00",
+      "anchor_at": "2026-12-09T07:45:00+00:00",
+      "correct": false,
+      "created_at": "2026-12-09T07:46:26.371082+00:00",
+      "error_ticks": -111,
+      "evaluated_at": "2026-12-09T08:01:12.095327+00:00",
+      "predicted_interval_ticks": 127,
+      "predicted_restock_at": "2026-12-09T09:52:00+00:00",
+      "prediction_method": "MEDIAN_HISTORY",
+      "tolerance_ticks": 9,
+      "window_end_at": "2026-12-09T10:01:00+00:00",
+      "window_start_at": "2026-12-09T09:43:00+00:00"
     }
   ],
   "recent_depleted_times": [
@@ -13179,7 +13181,6 @@
     "2026-12-09T07:45:00+00:00"
   ],
   "recent_restock_times": [
-    "2026-12-07T12:20:00+00:00",
     "2026-12-07T17:06:00+00:00",
     "2026-12-07T21:50:00+00:00",
     "2026-12-07T22:15:00+00:00",
@@ -13189,7 +13190,8 @@
     "2026-12-08T12:20:00+00:00",
     "2026-12-08T12:40:00+00:00",
     "2026-12-09T06:28:00+00:00",
-    "2026-12-09T06:42:00+00:00"
+    "2026-12-09T06:42:00+00:00",
+    "2026-12-09T08:01:00+00:00"
   ],
   "sent_notification_keys": []
 }
