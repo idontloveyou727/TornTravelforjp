@@ -1,12 +1,12 @@
 {
   "active_prediction_evaluation": {
-    "anchor_at": "2026-12-09T12:19:00+00:00",
-    "created_at": "2026-12-09T11:06:36.146351+00:00",
+    "anchor_at": "2026-12-09T13:20:00+00:00",
+    "created_at": "2026-12-09T13:10:47.850252+00:00",
     "predicted_interval_ticks": 125,
-    "predicted_restock_at": "2026-12-09T14:24:00+00:00",
+    "predicted_restock_at": "2026-12-09T15:25:00+00:00",
     "prediction_method": "DEFAULT_125_TICKS",
-    "window_end_at": "2026-12-09T14:40:00+00:00",
-    "window_start_at": "2026-12-09T14:08:00+00:00"
+    "window_end_at": "2026-12-09T15:41:00+00:00",
+    "window_start_at": "2026-12-09T15:09:00+00:00"
   },
   "current_cycle_depletion_rate_samples": [],
   "depletion_rate_history": {
@@ -136,18 +136,18 @@
     210
   ],
   "last_estimated_depleted_at": "2026-12-09T12:19:00+00:00",
-  "last_estimated_restock_at": "2026-12-09T10:29:00+00:00",
+  "last_estimated_restock_at": "2026-12-09T12:07:00+00:00",
   "last_notified_restock_normalized_at": "2026-10-18T15:55:00+00:00",
-  "last_observed_at": "2026-12-09T13:06:23.769984+00:00",
+  "last_observed_at": "2026-12-09T13:10:47.849417+00:00",
   "last_positive_observation": {
     "country": "Japan",
     "item_id": 206,
-    "observed_at": "2026-12-09T11:04:26.687767+00:00",
-    "quantity": 1198
+    "observed_at": "2026-12-09T13:10:47.849417+00:00",
+    "quantity": 134
   },
-  "last_predicted_restock_at": "2026-12-09T14:24:00+00:00",
-  "last_quantity": 0,
-  "last_restock_normalized_at": "2026-12-09T10:29:00+00:00",
+  "last_predicted_restock_at": "2026-12-09T15:25:00+00:00",
+  "last_quantity": 134,
+  "last_restock_normalized_at": "2026-12-09T12:07:00+00:00",
   "pending_notifications": [
     {
       "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
@@ -22254,24 +22254,10 @@
     "accuracy": 0.52,
     "correct_count": 26,
     "evaluated_count": 50,
-    "last_error_ticks": 85,
+    "last_error_ticks": -137,
     "tolerance_ticks": 16
   },
   "prediction_evaluation_history": [
-    {
-      "actual_restock_at": "2026-12-03T18:04:00+00:00",
-      "anchor_at": "2026-12-03T12:13:00+00:00",
-      "correct": false,
-      "created_at": "2026-12-03T12:10:45.983717+00:00",
-      "error_ticks": 245,
-      "evaluated_at": "2026-12-03T18:04:24.695274+00:00",
-      "predicted_interval_ticks": 106,
-      "predicted_restock_at": "2026-12-03T13:59:00+00:00",
-      "prediction_method": "MEDIAN_HISTORY",
-      "tolerance_ticks": 16,
-      "window_end_at": "2026-12-03T14:15:00+00:00",
-      "window_start_at": "2026-12-03T13:43:00+00:00"
-    },
     {
       "actual_restock_at": "2026-12-03T19:52:00+00:00",
       "anchor_at": "2026-12-03T18:14:00+00:00",
@@ -22957,6 +22943,20 @@
       "tolerance_ticks": 16,
       "window_end_at": "2026-12-09T09:20:00+00:00",
       "window_start_at": "2026-12-09T08:48:00+00:00"
+    },
+    {
+      "actual_restock_at": "2026-12-09T12:07:00+00:00",
+      "anchor_at": "2026-12-09T12:19:00+00:00",
+      "correct": false,
+      "created_at": "2026-12-09T11:06:36.146351+00:00",
+      "error_ticks": -137,
+      "evaluated_at": "2026-12-09T13:10:47.849741+00:00",
+      "predicted_interval_ticks": 125,
+      "predicted_restock_at": "2026-12-09T14:24:00+00:00",
+      "prediction_method": "DEFAULT_125_TICKS",
+      "tolerance_ticks": 16,
+      "window_end_at": "2026-12-09T14:40:00+00:00",
+      "window_start_at": "2026-12-09T14:08:00+00:00"
     }
   ],
   "recent_depleted_times": [
@@ -22973,7 +22973,6 @@
     "2026-12-09T12:19:00+00:00"
   ],
   "recent_restock_times": [
-    "2026-12-08T01:49:00+00:00",
     "2026-12-08T05:55:00+00:00",
     "2026-12-08T07:14:00+00:00",
     "2026-12-08T09:21:00+00:00",
@@ -22983,7 +22982,8 @@
     "2026-12-09T00:00:00+00:00",
     "2026-12-09T02:01:00+00:00",
     "2026-12-09T06:28:00+00:00",
-    "2026-12-09T10:29:00+00:00"
+    "2026-12-09T10:29:00+00:00",
+    "2026-12-09T12:07:00+00:00"
   ],
   "sent_notification_keys": []
 }
