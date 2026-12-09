@@ -22110,6 +22110,7 @@
       "target_time": "2026-12-09T01:25:00+00:00"
     },
     {
+      "error_message": "Discord HTTP 404: {\"message\": \"Unknown Webhook\", \"code\": 10015}",
       "key": "AIRSTRIP_DEPARTURE_REMINDER:2026-12-09T02:26:00+00:00:2026-12-09T04:59:00+00:00",
       "notification_type": "AIRSTRIP_DEPARTURE_REMINDER",
       "prediction": {
@@ -22128,7 +22129,8 @@
         "predicted_restock_at": "2026-12-09T04:31:00+00:00",
         "prediction_method": "DEFAULT_125_TICKS"
       },
-      "status": "PENDING",
+      "sent_at": null,
+      "status": "FAILED",
       "target_time": "2026-12-09T04:59:00+00:00"
     },
     {
